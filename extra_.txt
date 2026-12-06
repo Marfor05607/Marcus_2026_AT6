@@ -1,0 +1,1 @@
+The UserInputValidator class is designed to validate user input, specifically checking for positive integers. It returns these values as a new list of integers.
